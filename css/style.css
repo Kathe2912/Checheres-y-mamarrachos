@@ -1,0 +1,98 @@
+body { scroll-behavior: smooth; }
+
+@font-face {
+    font-family: 'Dharma';
+    src: url('../tipografias/DharmaGothicM-Heavy.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Aloevera-Regular';
+    src: url('../tipografias/AloeveraDisplay-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Aloevera-Bold';
+    src: url('../tipografias/AloeveraDisplay-Bold.ttf') format('truetype');
+    font-weight: bold;
+}
+
+.carouselDescription{
+font-family: 'Aloevera-Regular';
+  background: #d9d9d9;
+}
+
+.bg-hero {
+  background: url('../img/hero.jpg') center/cover no-repeat;
+  position: relative;
+  color: #501400;
+}
+
+h1, h2, h3, h4, h5, h6{
+  font-family: 'Dharma';
+  font-size: 34;
+  color: #700811;
+  letter-spacing: 1px;
+}
+
+h1 { font-size: 60px; }
+h2 { font-size: 52px; }
+h3 { font-size: 44px; }
+h4 { font-size: 36px; }
+h5 { font-size: 36px; }
+h6 { font-size: 28px; }
+
+p{
+  font-family: 'Aloevera-Regular';
+}
+
+.btn-primary{
+  font-family: 'Aloevera-Regular';
+  background: #700811;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5); /* capa oscura real */
+  pointer-events: none; /* NO bloquea clics */
+  z-index: 1;
+}
+
+.card { transition: transform .3s; }
+.card:hover { transform: translateY(-8px); }
+.menu-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 2000;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%; /* relación 16:9 */
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100% !important;
+    height: 100% !important;
+    border: 0;
+    max-width: 100%;
+}
