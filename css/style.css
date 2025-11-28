@@ -97,3 +97,32 @@ p{
     border: 0;
     max-width: 100%;
 }
+
+
+/*Redes Sociales */
+.form-contacto {
+    position: relative;
+}
+
+/* Posiciona los iconos en la altura exacta del botón */
+.btn-enviar {
+    position: relative;
+}
+
+.social-right {
+    position: absolute;
+    display: flex;
+    gap: 15px;
+    right: 0;
+    top: calc(100% - 38px);   /* Ajuste fino exacto de la altura del botón */
+}
+
+.social-right i {
+    font-size: 35px;
+    color: #700811;
+    transition: transform 0.3s;
+}
+
+.social-right i:hover {
+    transform: scale(1.2);
+}
